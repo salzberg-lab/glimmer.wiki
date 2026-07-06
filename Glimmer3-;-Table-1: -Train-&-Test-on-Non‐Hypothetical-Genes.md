@@ -26,7 +26,8 @@ The columns labelled "*vs.* Glimmer2.13" are the Glimmer3 value minus the corres
 value. For example, an entry of "+2" in the "Matches" column means that Glimmer3 had 2 more matches
 than Glimmer2.13 on the genome for that row.
 
-[Open HTML file](nhtrain-nhcmp-table.jun06.html)
+[Open HTML file](nhtrain-nhcmp-table.jun06.html)  
+<iframe src="nhtrain-nhcmp-table.jun06.html width="100%" height="600"></iframe>
 
 Notes:
 
