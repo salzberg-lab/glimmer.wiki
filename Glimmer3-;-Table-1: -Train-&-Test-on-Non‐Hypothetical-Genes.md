@@ -27,7 +27,7 @@ value. For example, an entry of "+2" in the "Matches" column means that Glimmer3
 than Glimmer2.13 on the genome for that row.
 
 [Open HTML file](nhtrain-nhcmp-table.jun06.html)  
-<iframe src="nhtrain-nhcmp-table.jun06.html width="100%" height="600"></iframe>
+<iframe src="nhtrain-nhcmp-table.jun06.html" width="100%" height="600"></iframe>
 
 Notes:
 
