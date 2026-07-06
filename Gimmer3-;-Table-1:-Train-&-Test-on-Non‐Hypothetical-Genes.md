@@ -1,6 +1,6 @@
 # Glimmer3
 
-## Table 1:  Train & Test on Non-Hypothetical Genes
+## Table 1: Train & Test on Non-Hypothetical Genes
 
 This table shows the accuracy of Glimmer3 predictions on 30 microbial genomes from 
 [RefSeq at GenBank](ftp://ftp.ncbi.nih.gov/genomes/Bacteria). For each genome the set of genes is those without
