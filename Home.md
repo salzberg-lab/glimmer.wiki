@@ -29,7 +29,7 @@ Glimmer has been pre-compiled for the [Sun SPARC](ftp://ftp.ccb.jhu.edu/pub/soft
 [Sun 64-bit (AMD)](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer-302.x64.pkg.tar.gz) platforms by Mithun Sridharan. 
 
 The previous, legacy version of Glimmer, v2.13, can still be downloaded by 
-[clicking here](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) and is described on [this page](glimmer2), including a summary of the
+[clicking here](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) and is described on [this page](Glimmer2), including a summary of the
 changes made from Glimmer2 to Glimmer3.
 
 ## Systems Related to Glimmer
