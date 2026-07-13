@@ -22,7 +22,7 @@ archaeal, and viral genomes around the world.
 
 Glimmer version 3.02b is the current version of the system.
 
-[Version 3.02 Release Notes](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glim302notes.pdf)        
+[Version 3.02 Release Notes](glim302notes.pdf)        
 [Download Glimmer v3.02](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer302b.tar.gz)
 
 Glimmer has been pre-compiled for the [Sun SPARC](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer-302.SPARC.pkg.tar.gz) and 
@@ -53,7 +53,7 @@ tar xzf glimmer302b.tar.gz
 ```
 
 A directory named `glimmer3.02` will be created, containing a file
-[glim302notes.pdf](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glim302notes.pdf) with instructions on compiling and running the system.
+[glim302notes.pdf](glim302notes.pdf) with instructions on compiling and running the system.
 
 ## References
 

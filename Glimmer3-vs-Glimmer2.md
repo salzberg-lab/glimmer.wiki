@@ -33,7 +33,7 @@ parameters and options, and in output formats. Some specific differences are:
 8.  The **glimmer3** program will process a multi-fasta sequence file. The outputs for each sequence
     are preceded by the fasta-header line in both the **.detail** and **.predict** files.
 
-For more information on Glimmer3 see the [Version 3.02 Release Notes](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glim302notes.pdf)
+For more information on Glimmer3 see the [Version 3.02 Release Notes](glim302notes.pdf)
 
 # Glimmer3 vs. Glimmer2.13 Accuracy
 
