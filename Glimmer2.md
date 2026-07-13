@@ -2,25 +2,24 @@
 
 This page describes the old version 2.13 of Glimmer. Glimmer version 3 has reduced the number of
 false-positive predictions and has improved the accuracy of start codon predictions. For more about
-Glimmer3 and download information, click on [this link to Glimmer3](home).
-For Glimmer3 performance comparisons with Glimmer2 click on [Glimmer3 vs Glimmer2](glim3-vs-glim2).  
+Glimmer3 and download information, click on [this link to Glimmer3](Home).
+For Glimmer3 performance comparisons with Glimmer2 click on [Glimmer3 vs Glimmer2](Glimmer3-vs-Glimmer2).  
 
-Glimmer v2.13 can still be downloaded as [glimmer213.tar.gz](glimmer213.tar.gz).
-
+Glimmer v2.13 can still be downloaded as [glimmer213.tar.gz](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz).
 
 # About Glimmer
 
 Glimmer is a system for finding genes in microbial DNA, especially the genomes of bacteria, archaea,
 and viruses. Glimmer (Gene Locator and Interpolated Markov ModelER) uses interpolated Markov models
 (IMMs) to identify the coding regions and distinguish them from noncoding DNA. The IMM approach,
-described in our [*Nucleic Acids Research* paper on Glimmer 1.0](/papers/glimmer-nar.pdf) and in our
-[subsequent paper on Glimmer 2.0](glimmer2.pdf) , uses a combination of Markov models from
+described in our [*Nucleic Acids Research* paper on Glimmer 1.0](https://ccb.jhu.edu/papers/glimmer-nar.pdf) and in our
+[subsequent paper on Glimmer 2.0](https://ccb.jhu.edu/papers/glimmer2.pdf) , uses a combination of Markov models from
 1st through 8th-order, weighting each model according to its predictive power. Glimmer 1.0 and 2.0
 use 3-periodic nonhomogenous Markov models in their IMMs.  
 Glimmer is the primary microbial gene finder at TIGR, and has been used to annotate the complete
 genomes of over 80 bacterial species at TIGR and elsewhere. Its analyses of some of these genomes
 and others is available at the [Comprehensive Microbial Resource](https://cmr.tigr.org) site.  
-For our eukaryotic gene finders go to the [GlimmerHMM site](/software/glimmerhmm) .
+For our eukaryotic gene finders go to the [GlimmerHMM site](https://github.com/dpuiu/glimmerhmm/wiki) .
 
 # Glimmer 2.13's Accuracy
 
@@ -80,8 +79,8 @@ on the original Glimmer output. This program moves the start codons according to
 likely ribosome binding sites. Glimmer3 will have this RBS functionality built into the code as well
 as many other improvements.  
   
-A sample of Glimmer 2.13 output for H. pylori is contained [here](ghp.130min.out) . The Glimmer 2.13
-output format is explained in this [readme file](glimmer2.readme) .
+A sample of Glimmer 2.13 output for H. pylori is contained [here](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/ghp.130min.out) . The Glimmer 2.13
+output format is explained in this [readme file](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer2.readme) .
 
 # Speed
 
@@ -103,7 +102,7 @@ train on a closely similar genome.
 This software is [OSI Certified Open Source Software](https://www.opensource.org/docs/definition.php).
 [<img src="/img/osi-certified-60x50.png" style="vertical-align:middle;" data-border="0" height="50" />](https://www.opensource.org/docs/definition.php)  
   
-To download the complete [Glimmer2.13 system](glimmer213.tar.gz) , just [click here](glimmer213.tar.gz) .  
+To download the complete [Glimmer2.13 system](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) , just [click here](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) .  
   
 After downloading, uncompress the distribution file by typing:  
 ```
@@ -111,18 +110,18 @@ tar -xzf glimmer213.tar.gz
 ```      
 
 A directory will be created which contains the source files, training data sets, and other
-supporting files. See the included "readme" files for more information or look at [this README](README) .  
+supporting files. See the included "readme" files for more information or look at [this README](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/README) .  
 
 # References
 
 For a description of Glimmer 1.0 and 2.0 see our papers:  
 
 A.L. Delcher, D. Harmon, S. Kasif, O. White, and S.L. Salzberg. 
-[Improved microbial gene identification with GLIMMER](/papers/glimmer2.pdf) 
+[Improved microbial gene identification with GLIMMER](https://ccb.jhu.edu/papers/glimmer2.pdf) 
 *Nucleic Acids Research,* 27:23 (1999), 4636-4641.  
 
 S. Salzberg, A. Delcher, S. Kasif, and O. White. 
-[Microbial gene identification using interpolated Markov models](/papers/glimmer-nar.pdf) 
+[Microbial gene identification using interpolated Markov models](https://ccb.jhu.edu/papers/glimmer-nar.pdf) 
 *Nucleic Acids Research* 26:2 (1998), 544-548.
 
 

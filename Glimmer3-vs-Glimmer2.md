@@ -33,7 +33,7 @@ parameters and options, and in output formats. Some specific differences are:
 8.  The **glimmer3** program will process a multi-fasta sequence file. The outputs for each sequence
     are preceded by the fasta-header line in both the **.detail** and **.predict** files.
 
-For more information on Glimmer3 see the [Version 3.02 Release Notes](glim302notes.pdf)
+For more information on Glimmer3 see the [Version 3.02 Release Notes](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glim302notes.pdf)
 
 # Glimmer3 vs. Glimmer2.13 Accuracy
 
@@ -57,20 +57,20 @@ from [RefSeq at GenBank](ftp://ftp.ncbi.nih.gov/genomes/Bacteria).
 Glimmer is [OSI Certified Open Source Software](https://www.opensource.org/docs/definition.php) .
 [<img src="/img/osi-certified-60x50.png" style="vertical-align:middle;" height="50" />](https://www.opensource.org/docs/definition.php)
 
-Click here for [Glimmer3.02](home).  
-Click here for [Glimmer2.13](glimmer2).
+Click here for [Glimmer3.02](Home).  
+Click here for [Glimmer2.13](Glimmer2).
 
 # References
 
 For descriptions of the three major versions of Glimmer see our papers:
 
 - S. Salzberg, A. Delcher, S. Kasif, and O. White. 
-  [Microbial gene identification using interpolated Markov models](glimmer-nar.pdf), *Nucleic Acids Research* 26:2 (1998), 544-548.
+  [Microbial gene identification using interpolated Markov models](https://ccb.jhu.edu/papers/glimmer-nar.pdf), *Nucleic Acids Research* 26:2 (1998), 544-548.
 - A.L. Delcher, D. Harmon, S. Kasif, O. White, and S.L. Salzberg. 
-  [Improved microbial gene identification with GLIMMER](glimmer2.pdf), *Nucleic Acids Research* 27:23 (1999),
+  [Improved microbial gene identification with GLIMMER](https://ccb.jhu.edu/papers/glimmer2.pdf), *Nucleic Acids Research* 27:23 (1999),
   4636-4641.
 - A.L. Delcher, K.A. Bratke, E.C. Powers, and S.L. Salzberg. 
-  [Identifying bacterial genes and endosymbiont DNA with Glimmer](glimmer3.pdf), *Bioinformatics* 23:6 (2007), 673-679.
+  [Identifying bacterial genes and endosymbiont DNA with Glimmer](https://ccb.jhu.edu/papers/glimmer3.pdf), *Bioinformatics* 23:6 (2007), 673-679.
 
 # Acknowledgements
 
