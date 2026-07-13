@@ -99,8 +99,8 @@ train on a closely similar genome.
 
 # Obtaining Glimmer
 
-This software is [OSI Certified Open Source Software](https://www.opensource.org/docs/definition.php).
-[<img src="/img/osi-certified-60x50.png" style="vertical-align:middle;" data-border="0" height="50" />](https://www.opensource.org/docs/definition.php)  
+This software is 
+<a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="120"></a>.
   
 To download the complete [Glimmer2.13 system](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) , just [click here](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) .  
   

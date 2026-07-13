@@ -43,8 +43,7 @@ distinguish coding from non-coding DNA.
 
 ## Obtaining Glimmer
 
-Glimmer is [OSI Certified Open Source Software](https://www.opensource.org/docs/definition.php) .
-[<img src="/img/osi-certified-60x50.png" style="vertical-align:middle;" height="50" />](https://www.opensource.org/docs/definition.php)
+Glimmer is <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="120"></a>.
 
 Click here to [download the complete Glimmer3 system](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer302b.tar.gz) . 
 After downloading, uncompress the distribution file by typing:  

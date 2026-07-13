@@ -54,8 +54,8 @@ from [RefSeq at GenBank](ftp://ftp.ncbi.nih.gov/genomes/Bacteria).
 
 # Obtaining Glimmer
 
-Glimmer is [OSI Certified Open Source Software](https://www.opensource.org/docs/definition.php) .
-[<img src="/img/osi-certified-60x50.png" style="vertical-align:middle;" height="50" />](https://www.opensource.org/docs/definition.php)
+Glimmer is 
+<a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="120"></a>.
 
 Click here for [Glimmer3.02](Home).  
 Click here for [Glimmer2.13](Glimmer2).
