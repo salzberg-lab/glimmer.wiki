@@ -72,3 +72,7 @@ Glimmer was supported in the past by the [National Library of Medicine](https://
 NIH under grants R01-LM007938 and R01-LM06845 (to Steven Salzberg) and by the the 
 [National Science Foundation](https://www.nsf.gov/) under grants IRI-9530462 and IIS-9902923 (to Steven Salzberg and
 Art Delcher). Currently it is supported by the National Institute of General Medical Sciences
+
+## Contact Information
+
+You can contact us about Glimmer at: [mpertea@jhu.edu](mailto:mpertea@jhu.edu?subject=Glimmer)
