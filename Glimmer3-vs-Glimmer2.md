@@ -40,15 +40,15 @@ For more information on Glimmer3 see the [Version 3.02 Release Notes](glim302not
 Below are links to some comparisons of the results of Glimmer3 and Glimmer2 on 30 microbial genomes
 from [RefSeq at GenBank](ftp://ftp.ncbi.nih.gov/genomes/Bacteria).
 
-1.  [Table 1.](g3.table1.jun01) Probability models trained on genes with annotated function.
+1.  [Table 1.](Table1) Probability models trained on genes with annotated function.
     Predictions compared to the same set.
-2.  [Table 2.](g3.table2.jun01) Probability models trained on genes with annotated function.
+2.  [Table 2.](Table2) Probability models trained on genes with annotated function.
     Predictions compared to *all* annotated genes.
-3.  [Table 3.](g3.table3.jun01) Probability models trained on the output of the **long-orfs**
+3.  [Table 3.](Table3) Probability models trained on the output of the **long-orfs**
     program. Predictions compared to genes with annotated function.
-4.  [Table 4.](g3.table4.jun01) Probability models trained on the output of the **long-orfs**
+4.  [Table 4.](Table4) Probability models trained on the output of the **long-orfs**
     program. Predictions compared to *all* annotated genes.
-5.  [Table 5.](g3.table5.jun01) Glimmer2.13 **long-orfs** output and Glimmer3 **long-orfs**
+5.  [Table 5.](Table5) Glimmer2.13 **long-orfs** output and Glimmer3 **long-orfs**
     output compared to all annotated genes.
   
 
