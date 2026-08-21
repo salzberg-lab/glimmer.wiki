@@ -20,17 +20,13 @@ archaeal, and viral genomes around the world.
 
 ## Versions
 
-Glimmer version 3.02b is the current version of the system.
+Glimmer version 3.02b is the current version.
 
 [Version 3.02 Release Notes](glim302notes.pdf)        
-[Download Glimmer v3.02](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer302b.tar.gz)
-
-Glimmer has been pre-compiled for the [Sun SPARC](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer-302.SPARC.pkg.tar.gz) and 
-[Sun 64-bit (AMD)](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer-302.x64.pkg.tar.gz) platforms by Mithun Sridharan. 
-
-The previous, legacy version of Glimmer, v2.13, can still be downloaded by 
-[clicking here](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer213.tar.gz) and is described on [this page](Glimmer2), including a summary of the
-changes made from Glimmer2 to Glimmer3.
+Download Glimmer v3.02 using
+```
+git clone https://github.com/salzberg-lab/glimmer.git
+```
 
 ## Systems Related to Glimmer
 
@@ -38,21 +34,9 @@ For the eukaryotic version of Glimmer go to the [GlimmerHMM site](https://github
 
 For the metagenomic version of Glimmer go to the [Glimmer-MG site on github](https://github.com/davek44/Glimmer-MG).
 
-Both these systems are entirely separate programs from Glimmer, but both use Glimmer-style IMMs to
-distinguish coding from non-coding DNA.
-
-## Obtaining Glimmer
+Both these systems are entirely separate programs from Glimmer, but both use Glimmer-style IMMs to distinguish coding from non-coding DNA.
 
 Glimmer is <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="120"></a>.
-
-Click here to [download the complete Glimmer3 system](ftp://ftp.ccb.jhu.edu/pub/software/glimmer+/glimmer302b.tar.gz) . 
-After downloading, uncompress the distribution file by typing:  
-```
-tar xzf glimmer302b.tar.gz
-```
-
-A directory named `glimmer3.02` will be created, containing a file
-[glim302notes.pdf](glim302notes.pdf) with instructions on compiling and running the system.
 
 ## References
 
