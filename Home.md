@@ -22,9 +22,11 @@ archaeal, and viral genomes around the world.
 
 Glimmer version 3.02b is the current version. [Version 3.02 Release Notes](glim302notes.pdf)        
 
-Download Glimmer v3.02 using:
+Download and compile Glimmer v3.02 using:
 ```
 git clone https://github.com/salzberg-lab/glimmer.git
+cd glimmer/src
+make CXXFLAGS="-std=c++11"
 ```
 
 ## Systems Related to Glimmer
