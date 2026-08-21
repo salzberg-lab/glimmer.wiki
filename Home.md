@@ -5,14 +5,14 @@
 Glimmer is a system for finding genes in microbial DNA, especially the genomes of bacteria, archaea,
 and viruses. Glimmer (Gene Locator and Interpolated Markov ModelER) uses interpolated Markov models
 (IMMs) to identify the coding regions and distinguish them from noncoding DNA. The IMM approach is
-described in our original [*Nucleic Acids Research* paper on Glimmer 1.0](https://ccb.jhu.edu/papers/glimmer-nar.pdf)
-and in our [subsequent paper on Glimmer 2.0](https://ccb.jhu.edu/papers/glimmer2.pdf). The IMM is a combination of
+described in our original [*Nucleic Acids Research* paper on Glimmer 1.0](glimmer-nar.pdf)
+and in our [subsequent paper on Glimmer 2.0](glimmer2.pdf). The IMM is a combination of
 Markov models from 1st through 8th-order, where the order used is determined by the amount of data
 available to train the model. In addition, the positions used as context for the model need not
 immediately precede the predicted postion but are determined by a decision procedure based on the
 predictive power of each position in the training data set (which we term an Interpolated Context
 Model or ICM). The models for coding sequence are 3-periodic nonhomogenous Markov models.
-Improvements made in version 3 of Glimmer are described in the [third Glimmer paper](https://ccb.jhu.edu/papers/glimmer3.pdf).
+Improvements made in version 3 of Glimmer are described in the [third Glimmer paper](glimmer3.pdf).
 
 Glimmer was the primary microbial gene finder used at The Institute for Genomic Research (TIGR),
 where it was first developed, and has been used to annotate the genomes of thousands of bacterial,
@@ -46,12 +46,12 @@ Glimmer is <a href="https://opensource.org/">OSI Certified Open Source Software<
 For descriptions of the three major versions of Glimmer see our papers:
 
 - S. Salzberg, A. Delcher, S. Kasif, and O. White. 
-  [Microbial gene identification using interpolated Markov models](https://ccb.jhu.edu/papers/glimmer-nar.pdf), *Nucleic Acids Research* 26:2 (1998), 544-548.
+  [Microbial gene identification using interpolated Markov models](glimmer-nar.pdf), *Nucleic Acids Research* 26:2 (1998), 544-548.
 - A.L. Delcher, D. Harmon, S. Kasif, O. White, and S.L. Salzberg. 
-  [Improved microbial gene identification with GLIMMER](https://ccb.jhu.edu/papers/glimmer2.pdf), *Nucleic Acids Research* 27:23 (1999),
+  [Improved microbial gene identification with GLIMMER](glimmer2.pdf), *Nucleic Acids Research* 27:23 (1999),
   4636-4641.
 - A.L. Delcher, K.A. Bratke, E.C. Powers, and S.L. Salzberg. 
-  [Identifying bacterial genes and endosymbiont DNA with Glimmer](https://ccb.jhu.edu/papers/glimmer3.pdf), *Bioinformatics* 23:6 (2007), 673-679.
+  [Identifying bacterial genes and endosymbiont DNA with Glimmer](glimmer3.pdf), *Bioinformatics* 23:6 (2007), 673-679.
 
 ## Acknowledgements
 
