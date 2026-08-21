@@ -5,7 +5,7 @@
 Glimmer is a system for finding genes in microbial DNA, especially the genomes of bacteria, archaea,
 and viruses. Glimmer (Gene Locator and Interpolated Markov ModelER) uses interpolated Markov models
 (IMMs) to identify the coding regions and distinguish them from noncoding DNA. The IMM approach is
-described in our original [*Nucleic Acids Research* paper on Glimmer 1.0](glimmer-nar.pdf)
+described in our original [*Nucleic Acids Research* paper on Glimmer 1.0](https://ccb.jhu.edu/papers/glimmer-nar.pdf)
 and in our [subsequent paper on Glimmer 2.0](https://ccb.jhu.edu/papers/glimmer2.pdf). The IMM is a combination of
 Markov models from 1st through 8th-order, where the order used is determined by the amount of data
 available to train the model. In addition, the positions used as context for the model need not
