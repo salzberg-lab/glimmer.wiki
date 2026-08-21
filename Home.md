@@ -5,7 +5,7 @@
 Glimmer is a system for finding genes in microbial DNA, especially the genomes of bacteria, archaea,
 and viruses. Glimmer (Gene Locator and Interpolated Markov ModelER) uses interpolated Markov models
 (IMMs) to identify the coding regions and distinguish them from noncoding DNA. The IMM approach is
-described in our original [*Nucleic Acids Research* paper on Glimmer 1.0](https://ccb.jhu.edu/papers/glimmer-nar.pdf)
+described in our original [*Nucleic Acids Research* paper on Glimmer 1.0](glimmer-nar.pdf)
 and in our [subsequent paper on Glimmer 2.0](https://ccb.jhu.edu/papers/glimmer2.pdf). The IMM is a combination of
 Markov models from 1st through 8th-order, where the order used is determined by the amount of data
 available to train the model. In addition, the positions used as context for the model need not
@@ -27,11 +27,13 @@ Download and compile Glimmer v3.02 using:
 git clone https://github.com/salzberg-lab/glimmer.git
 cd glimmer/src
 make CXXFLAGS="-std=c++11"
+ls ../bin/
 ```
+
 
 ## Systems Related to Glimmer
 
-For the eukaryotic version of Glimmer go to the [GlimmerHMM site](https://github.com/dpuiu/glimmerhmm/wiki).
+For the eukaryotic version of Glimmer go to the [GlimmerHMM site](https://github.com/salzberg-lab/glimmerhmm/wiki).
 
 For the metagenomic version of Glimmer go to the [Glimmer-MG site on github](https://github.com/davek44/Glimmer-MG).
 
