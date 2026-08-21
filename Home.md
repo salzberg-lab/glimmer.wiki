@@ -20,10 +20,9 @@ archaeal, and viral genomes around the world.
 
 ## Versions
 
-Glimmer version 3.02b is the current version.
+Glimmer version 3.02b is the current version. [Version 3.02 Release Notes](glim302notes.pdf)        
 
-[Version 3.02 Release Notes](glim302notes.pdf)        
-Download Glimmer v3.02 using
+Download Glimmer v3.02 using:
 ```
 git clone https://github.com/salzberg-lab/glimmer.git
 ```
